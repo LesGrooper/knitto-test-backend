@@ -1,8 +1,6 @@
-# PT Knitto Customer Order System - Documentation
+# PT Knitto Customer Order System
 
-**Melanjutkan dari PT Knitto Backend REST API**
-
-Dokumentasi lengkap untuk sistem order pembelian customer yang baru diimplementasikan dengan worker/timer untuk processing dan rekap data.
+Dokumentasi untuk sistem order pembelian.
 
 ---
 
